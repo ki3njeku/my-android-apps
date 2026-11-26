@@ -96,7 +96,6 @@ class QuestionsActivity : AppCompatActivity(){
         scoreView = findViewById(R.id.scoreDisplay)
         nextButton.text = getText(R.string.next)
         val extras = intent.extras
-
         //Getting the values from the previous activities
         progress.max = extras?.getInt(Constants.KEY1)!! - 1
         val userName = extras.getString(Constants.KEY3).toString()

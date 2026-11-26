@@ -5,13 +5,22 @@
     <color name="primaryLight">#F8FAFC</color>
     <color name="primaryDark">#0F172A</color>
     <color name="surfaceLight">#FFFFFF</color>
-    <color name="surfaceDark">#1E293B</color>
+    <color name="surfaceDark">#30EAEAEA</color>
     <color name="accentLight">#EA580C</color>
     <color name="accentLightText">#FFFFFF</color>
     <color name="primaryLightText">#0F172A</color>
+    <color name="secondaryColorLight">#C2B280</color>
+    <color name="secondaryColorLightText">#36454F</color>
+    <color name="correctLight">#059669</color>
+    <color name="wrongLight">#DC2626</color>
+
     <color name="primaryDarkText">#F8FAFC</color>
     <color name="surfaceLightText">#0F172A</color>
     <color name="surfaceDarkText">#FFFFFF</color>
     <color name="accentDark">#55604C</color>
     <color name="accentDarkText">#F7F5F0</color>
+    <color name="secondaryColorDark">#36454F</color>
+    <color name="secondaryColorDarkText">#EBEAE6</color>
+    <color name="correctDark">#10B981</color>
+    <color name="wrongDark">#EF4444</color>
 </resources>

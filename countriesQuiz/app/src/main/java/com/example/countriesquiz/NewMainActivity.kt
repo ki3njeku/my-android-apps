@@ -18,6 +18,7 @@ class NewMainActivity : AppCompatActivity() {
     private lateinit var capitalsButton: ImageButton
     private var currentChoice: Short = 1
     override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         setContentView(R.layout.new_main_activity)
         nextButton = findViewById(R.id.next_button)
@@ -29,11 +30,12 @@ class NewMainActivity : AppCompatActivity() {
     }
 
     fun setSelectionAnime(view: View){
-        if(view.isActivated){
-            android.view.animation.AnimationUtils.loadAnimation(this, R.anim.select_anime).also{
+        if(!view.isActivated ) {
+            android.view.animation.AnimationUtils.loadAnimation(this, R.anim.select_anime).also {
                 view.startAnimation(it)
             }
         }
+        view.isActivated = true
     }
     fun setOnClick(view: View){
         view.setOnClickListener {
@@ -41,27 +43,33 @@ class NewMainActivity : AppCompatActivity() {
                 R.id.next_button->{
                     Intent(this, NewQuestionsActivity::class.java).also{
                         startActivity(it)
-                        it.putExtra("MISKA MUSKA MOUSE KA TOOLS", currentChoice)
+                        it.putExtra(Constants.KEY6, currentChoice)
+                        finish()
                     }
                 }
                 R.id.capitals_button->{
                     currentChoice = 0
-                    view.isActivated = true
                     resetSize(flagsButton)
+                    setSelectionAnime(view)
                     Toast.makeText(this, "This hasn't been implemented yet", Toast.LENGTH_SHORT).show()
                 }
                 R.id.flag_button->{
+                        resetSize(capitalsButton)
+                        setSelectionAnime(view)
+
                     view.isActivated = true
-                    resetSize(capitalsButton)
                     currentChoice = 1
                 }
             }
-            setSelectionAnime(view)
         }
     }
     fun resetSize(view: View){
-        view.scaleY = 1f
-        view.scaleX = 1f
-        view.isActivated = false
+        if(view.isActivated) {
+            view.clearAnimation()
+            android.view.animation.AnimationUtils.loadAnimation(this, R.anim.unselect_anime).also {
+                view.startAnimation(it)
+            }
+            view.isActivated = false
+        }
     }
 }

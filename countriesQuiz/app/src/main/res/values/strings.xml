@@ -24,4 +24,10 @@
     <string name="flag_button">flag button</string>
     <string name="flags">Flags</string>
     <string name="capitals">Capitals</string>
+    <string name="question_number_question">How many questions\n do you want</string>
+    <string name="start">Start</string>
+    <string name="_5">5</string>
+    <string name="flag">Flag</string>
+    <string name="congratulations">Congratulations</string>
+    <string name="your_score">Your Score</string>
 </resources>

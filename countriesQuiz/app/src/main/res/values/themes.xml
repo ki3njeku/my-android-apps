@@ -8,6 +8,10 @@
         <item name="colorOnSurface">@color/surfaceLightText</item>
         <item name="colorAccent">@color/accentLight</item>
         <item name="colorTertiary">@color/accentLightText</item>
+        <item name="colorSecondary">@color/secondaryColorLight</item>
+        <item name="colorOnSecondary">@color/secondaryColorLightText</item>
+        <item name="colorSecondaryContainer">@color/correctLight</item>
+        <item name="colorTertiaryContainer">@color/wrongLight</item>
     </style>
 
     <style name="Theme.CountriesQuiz" parent="Base.Theme.CountriesQuiz" />
