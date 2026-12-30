@@ -35,10 +35,20 @@ class NewQuestionsActivity : AppCompatActivity() {
             }
         })
         startButton.setOnClickListener {
-            Intent(this, FlagQuestionsActivity::class.java).let{
-                it.putExtra(Constants.KEY7, betterSeekbar.progress)
-                startActivity(it)
-                finish()
+            val extras = intent.extras
+            val choice = extras?.getInt(Constants.KEY6)
+            if(choice == 0) {
+                Intent(this, FlagQuestionsActivity::class.java).let {
+                    it.putExtra(Constants.KEY7, betterSeekbar.progress)
+                    startActivity(it)
+                    finish()
+                }
+            }else{
+                Intent(this, CapitalsActivity::class.java).let {
+                    it.putExtra(Constants.KEY7, betterSeekbar.progress)
+                    startActivity(it)
+                    finish()
+                }
             }
         }
 

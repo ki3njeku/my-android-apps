@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyBudgetPlanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorAccent">@color/brand_dark</item>
+        <item name="colorPrimary">@color/text_strong_dark</item>
+        <item name="colorSecondary">@color/text_weak_dark</item>
+        <item name="colorOnPrimaryContainer">@color/stroke_strong_dark</item>
+        <item name="colorOnSecondary">@color/strong_weak_dark</item>
+        <item name="colorPrimaryContainer">@color/fill_dark</item>
+        <item name="colorSecondaryContainer">@color/background_dark</item>
+    </style>
+</resources>

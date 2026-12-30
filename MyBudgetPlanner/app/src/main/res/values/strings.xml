@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyBudgetPlanner</string>
+    <string name="transactions_header">Recent transactions</string>
+    <string name="distribution">Distribution</string>
+    <string name="balance">Balance</string>
+    <string name="icon">icon</string>
+</resources>

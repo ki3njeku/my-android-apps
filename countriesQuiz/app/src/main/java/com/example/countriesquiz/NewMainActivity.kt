@@ -16,7 +16,7 @@ class NewMainActivity : AppCompatActivity() {
     private lateinit var nextButton: AppCompatButton
     private lateinit var flagsButton: ImageButton
     private lateinit var capitalsButton: ImageButton
-    private var currentChoice: Short = 1
+    private var currentChoice: Int = 0
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
@@ -42,23 +42,22 @@ class NewMainActivity : AppCompatActivity() {
             when(view.id){
                 R.id.next_button->{
                     Intent(this, NewQuestionsActivity::class.java).also{
-                        startActivity(it)
                         it.putExtra(Constants.KEY6, currentChoice)
+                        startActivity(it)
                         finish()
                     }
                 }
                 R.id.capitals_button->{
-                    currentChoice = 0
+                    currentChoice = 1
                     resetSize(flagsButton)
                     setSelectionAnime(view)
-                    Toast.makeText(this, "This hasn't been implemented yet", Toast.LENGTH_SHORT).show()
+                    view.isActivated = true
                 }
                 R.id.flag_button->{
-                        resetSize(capitalsButton)
-                        setSelectionAnime(view)
-
+                    currentChoice = 0
+                    resetSize(capitalsButton)
+                    setSelectionAnime(view)
                     view.isActivated = true
-                    currentChoice = 1
                 }
             }
         }

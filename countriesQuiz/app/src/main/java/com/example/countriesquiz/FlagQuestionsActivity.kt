@@ -62,8 +62,12 @@ class FlagQuestionsActivity : AppCompatActivity() {
         repeat(4){
             do {
                 randoms = Random.nextInt(CountryNameObj.countryNames.size)
-            }while (Country(CountryNameObj.countryNames[randoms], countryFlagIds[randoms]) in selectedCountries)
-            selectedCountries.add(Country(CountryNameObj.countryNames[randoms], countryFlagIds[randoms]))
+            }while (Country(CountryNameObj.countryNames[randoms], countryFlagIds[randoms], "") in selectedCountries)
+            selectedCountries.add(Country(
+                CountryNameObj.countryNames[randoms],
+                countryFlagIds[randoms],
+                ""
+            ))
         }
         val correctAnswer = selectedCountries[Random.nextInt(selectedCountries.size)]
         val answers = mutableListOf<Answer>()
